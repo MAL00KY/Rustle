@@ -32,7 +32,7 @@
   <div class="doc-head">
     <p class="eyebrow">Rustle</p>
     <h1>Privacy policy</h1>
-    <p class="when">Last updated 30 September 2026</p>
+    <p class="when">Last updated 4 October 2026</p>
   </div>
 
   <div class="claim">
@@ -70,10 +70,13 @@
     install Rustle.</strong> Rustle can only hear its name if it is already listening, so while
     this setting is on, the microphone stays open. Up to the last ten minutes of sound are kept
     in memory and continually written over, so that a long dictation is never cut short. Rustle
-    keeps checking the most recent two or three seconds for its name. Stretches with no voice in
-    them are skipped. The rest are written to a temporary file for the speech engine to read, and
-    <strong>deleted as soon as it has read them</strong>. None of that sound is saved, it is gone
-    from memory when Rustle closes, and none of it leaves your computer.
+    listens for its name with a small detector that runs in memory on your computer, so checking
+    for the name writes nothing to disk; silence is not even checked.
+    Once it hears its name, what you say next is written to a temporary file for the speech engine
+    to read, and <strong>deleted as soon as it has read it</strong>. (Should that detector ever fail
+    to start, Rustle falls back to its older way of checking: short pieces with a voice in them
+    go to the speech engine the same way, and are deleted the same way.) None of that sound is
+    saved, it is gone from memory when Rustle closes, and none of it leaves your computer.
   </p>
   <p>
     If you would rather the microphone stayed closed until you hold the keys, turn off
@@ -258,8 +261,15 @@
     <li>
       <strong>Watching for your keys</strong>, so it knows when you are talking to it. This has to
       work while you are in another app, so Rustle watches the keyboard across Windows. It looks
-      only for the keys you chose, and it does not read or store anything else you type. It also
-      notices which keyboard language is switched on, so it can listen in that language.
+      only for the keys you chose, and it does not store anything you type. It also notices which
+      keyboard language is switched on, so it can listen in that language.
+    </li>
+    <li>
+      <strong>Typed snippet shortcuts</strong>, only if you give a snippet one. Then Rustle also
+      follows the word you are typing, so it can spot the shortcut and write the snippet in its
+      place. It holds no more letters than your longest shortcut, in memory, starts again at every
+      space, click or new window, and never writes any of it down or sends it anywhere. It ignores
+      typing in Rustle's own window. With no typed shortcuts set up, it does none of this.
     </li>
     <li>
       <strong>Typing into other apps</strong>, so your words appear where your cursor is. Rustle
