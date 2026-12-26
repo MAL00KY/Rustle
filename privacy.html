@@ -5,34 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy for Rustle</title>
 <meta name="description" content="Rustle does not send your voice, or anything you say, anywhere. Here is exactly what it keeps and where.">
+<meta name="theme-color" content="#0a110d">
+<meta property="og:title" content="Privacy policy for Rustle">
+<meta property="og:description" content="Rustle does not send your voice, or anything you say, anywhere. Here is exactly what it keeps and where.">
+<meta property="og:image" content="https://mal00ky.github.io/Rustle/pictures/card.jpg">
+<meta property="og:url" content="https://mal00ky.github.io/Rustle/privacy.html">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to the content</a>
 
-<div class="wrap">
-
-  <header class="mast">
-    <img src="logo.svg" width="34" height="34" alt="">
-    <b>Rustle</b>
-    <nav aria-label="Rustle" style="margin-left:auto; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px 18px;">
-      <a href="index.html" style="margin-left:0">Home</a>
-      <a href="pro.html" style="margin-left:0">Rustle Pro</a>
-      <a href="terms.html" style="margin-left:0">Terms</a>
-      <a href="refund.html" style="margin-left:0">Refunds</a>
+<div class="page">
+  <header class="nav w">
+    <a class="me" href="index.html">
+      <!-- drawn by tools\make-icons.py: the same mark as the app -->
+      <img src="logo.svg" width="34" height="34" alt="">Rustle</a>
+    <nav aria-label="Rustle">
+      <a class="wide" href="index.html#tools">Tools</a>
+      <a class="wide" href="privacy.html" aria-current="page">Privacy</a>
+      <a href="pro.html">Rustle Pro</a>
     </nav>
   </header>
 
-  <main id="main" tabindex="-1">
-
+  <main id="main" tabindex="-1" class="w doc">
   <div class="doc-head">
-    <p class="eyebrow">Rustle</p>
     <h1>Privacy policy</h1>
-    <p class="when">Last updated 25 December 2026</p>
+    <p class="fine">Last updated 25 December 2026</p>
   </div>
 
+  <div class="words">
   <div class="claim">
     <p><strong>Rustle does not send your voice, or anything you say, anywhere.</strong></p>
     <p>
@@ -308,7 +313,7 @@
     visit for security, under the
     <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
     Privacy Statement</a>. The site itself sets no cookies, has no analytics and no advertising,
-    and loads its typefaces from its own folder rather than from another company. Nothing of
+    and loads its typeface from its own folder rather than from another company. Nothing of
     Paddle's loads until you press a Buy button. The <a href="cookies.html">cookie policy</a> has
     the details.
   </p>
@@ -412,25 +417,31 @@
     Questions about any of this can go to
     <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>.
   </p>
-
+  </div>
   </main>
-
-  <footer>
-    <p>
-      Rustle is made and sold by Malik Alkhayat, publishing as Malix, in Jeddah, Saudi Arabia.
-      Rustle Pro is sold through Paddle.com, the merchant of record.
-      <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>
-    </p>
-    <p>
-      <a href="index.html">Home</a> &middot;
-      <a href="pro.html">Rustle Pro</a> &middot;
-      <a href="terms.html">Terms</a> &middot;
-      <a href="refund.html">Refunds</a> &middot;
-      <a href="cookies.html">Cookies</a>
-    </p>
-    <p>&copy; 2026 Malik Alkhayat</p>
-  </footer>
-
 </div>
+
+<footer class="foot low">
+  <img class="big" src="mark.svg" width="568" height="536" alt="" loading="lazy">
+  <div class="w">
+    <div class="t">
+      <nav aria-label="All pages">
+        <a href="index.html">Home</a>
+        <a href="pro.html">Rustle Pro</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refunds</a>
+        <a href="cookies.html">Cookies</a>
+      </nav>
+      <p class="fine">
+        Rustle Pro is sold through Paddle.com, the merchant of record.
+        <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>
+      </p>
+      <p class="fine">&copy; 2026 Malix</p>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
 </body>
 </html>

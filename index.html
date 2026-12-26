@@ -4,180 +4,245 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rustle: say it, and it happens</title>
-<meta name="description" content="Voice typing and voice commands for Windows that run on your own computer. Nothing you say is sent anywhere.">
+<meta name="description" content="Talk instead of typing on Windows, with more than forty small tools around it. It runs on your own computer, and nothing you say is sent anywhere.">
+<meta name="theme-color" content="#0a110d">
+<meta property="og:title" content="Rustle: say it, and it happens">
+<meta property="og:description" content="Talk instead of typing on Windows, with more than forty small tools around it. It runs on your own computer, and nothing you say is sent anywhere.">
+<meta property="og:image" content="https://mal00ky.github.io/Rustle/pictures/card.jpg">
+<meta property="og:url" content="https://mal00ky.github.io/Rustle/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to the content</a>
 
-<div class="wrap">
-
-  <header class="mast">
+<header class="nav w">
+  <a class="me" href="index.html" aria-current="page">
     <!-- drawn by tools\make-icons.py: the same mark as the app -->
-    <img src="logo.svg" width="34" height="34" alt="">
-    <b>Rustle</b>
-    <nav aria-label="Rustle" style="margin-left:auto; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px 18px;">
-      <a href="pro.html" style="margin-left:0">Rustle Pro</a>
-      <a href="privacy.html" style="margin-left:0">Privacy</a>
-      <a href="terms.html" style="margin-left:0">Terms</a>
-      <a href="refund.html" style="margin-left:0">Refunds</a>
-    </nav>
-  </header>
+    <img src="logo.svg" width="34" height="34" alt="">Rustle</a>
+  <nav aria-label="Rustle">
+    <a class="wide" href="#tools">Tools</a>
+    <a class="wide" href="privacy.html">Privacy</a>
+    <a href="pro.html">Rustle Pro</a>
+  </nav>
+</header>
 
-  <main id="main" tabindex="-1">
-
-  <div class="hero">
-    <h1>Say it, and it happens.</h1>
-    <p class="lede">
-      Hold two keys, say what you mean, and let go. The words appear wherever your cursor is.
-      Say the name of an app and it opens. <em>It all runs on your own computer</em>, so nothing
-      you say is sent anywhere, and there is no account to make.
-    </p>
-
-    <div class="get">
-      <a class="btn" href="https://apps.microsoft.com/detail/9N03MH842P4Q">Get it from the Microsoft Store</a>
-      <a class="btn plain" href="privacy.html">Read the privacy policy</a>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="w g">
+    <div class="t">
+      <h1>Say it, and it happens</h1>
+      <p class="lede">
+        Hold two keys, talk, and let go. Your words appear wherever your cursor is.
+        Say the name of an app and it opens.
+      </p>
+      <p><a class="btn press" href="https://apps.microsoft.com/detail/9N03MH842P4Q">Get it from the Microsoft Store</a></p>
+      <p class="fine">Free. Windows 10 and 11. No account.</p>
     </div>
-    <p class="fine">Free. Windows 10 and 11. <a href="pro.html">There is a Pro version</a> if you use it every day.</p>
+
+    <!-- An example to hold. site.js plays it; it never asks for the microphone. -->
+    <div class="demo">
+      <div class="markbox">
+        <svg class="mark halo" viewBox="-2.2 -1.4 28.4 26.8" aria-hidden="true"><defs><linearGradient id="uh" gradientUnits="userSpaceOnUse" x1="-1.273" y1="25.273" x2="25.3" y2="-1.3"><stop stop-color="#96D8A8"/><stop offset="1" stop-color="#F1FBE9"/></linearGradient><linearGradient id="lh" gradientUnits="userSpaceOnUse" x1="-1.273" y1="25.273" x2="25.3" y2="-1.3"><stop stop-color="#326548"/><stop offset="1" stop-color="#74B889"/></linearGradient></defs><path fill="url(#uh)" d="M-0.316 17.300L3.466 14.200L2.124 20.300L-1.658 23.400Z"/><path fill="url(#uh)" d="M6.068 10.100L9.850 7.000L8.073 15.079L4.098 19.053Z"/><path fill="url(#uh)" d="M11.880 5.500L15.662 2.400L14.227 8.925L10.252 12.899Z"/><path fill="url(#uh)" d="M16.900 4.500L20.682 1.400L20.380 2.771L16.406 6.745Z"/><path fill="url(#lh)" d="M7.594 17.255L7.100 19.500L3.318 22.600L3.620 21.229Z"/><path fill="url(#lh)" d="M13.748 11.101L12.120 18.500L8.338 21.600L9.773 15.075Z"/><path fill="url(#lh)" d="M19.902 4.947L17.932 13.900L14.150 17.000L15.927 8.921Z"/><path fill="url(#lh)" d="M21.876 3.700L25.658 0.600L24.316 6.700L20.534 9.800Z"/></svg>
+        <svg class="mark live" viewBox="-2.2 -1.4 28.4 26.8" aria-hidden="true"><defs><linearGradient id="uv" gradientUnits="userSpaceOnUse" x1="-1.273" y1="25.273" x2="25.3" y2="-1.3"><stop stop-color="#96D8A8"/><stop offset="1" stop-color="#F1FBE9"/></linearGradient><linearGradient id="lv" gradientUnits="userSpaceOnUse" x1="-1.273" y1="25.273" x2="25.3" y2="-1.3"><stop stop-color="#326548"/><stop offset="1" stop-color="#74B889"/></linearGradient></defs><path fill="url(#uv)" d="M-0.316 17.300L3.466 14.200L2.124 20.300L-1.658 23.400Z"/><path fill="url(#uv)" d="M6.068 10.100L9.850 7.000L8.073 15.079L4.098 19.053Z"/><path fill="url(#uv)" d="M11.880 5.500L15.662 2.400L14.227 8.925L10.252 12.899Z"/><path fill="url(#uv)" d="M16.900 4.500L20.682 1.400L20.380 2.771L16.406 6.745Z"/><path fill="url(#lv)" d="M7.594 17.255L7.100 19.500L3.318 22.600L3.620 21.229Z"/><path fill="url(#lv)" d="M13.748 11.101L12.120 18.500L8.338 21.600L9.773 15.075Z"/><path fill="url(#lv)" d="M19.902 4.947L17.932 13.900L14.150 17.000L15.927 8.921Z"/><path fill="url(#lv)" d="M21.876 3.700L25.658 0.600L24.316 6.700L20.534 9.800Z"/></svg>
+      </div>
+      <p class="say" aria-hidden="true"></p>
+      <div class="field" aria-live="polite">
+        <b><span class="where">An email</span><span class="did"></span></b>
+        <p>Thanks for sending that over. The second version is the one to go with.</p>
+      </div>
+      <button type="button" class="btn press hold" hidden>Hold to talk</button>
+      <p class="fine">An example. This page never uses your microphone.</p>
+    </div>
   </div>
+</section>
 
-  <section>
-    <h2>What it does</h2>
-    <div class="does">
-      <div>
-        <b>Typing</b>
-        <span>Dictate into any app in Windows: a message, an email, a document, a code editor.
-              If there is nowhere to type, Rustle puts the words on your clipboard instead.</span>
-      </div>
-      <div>
-        <b>Commands</b>
-        <span>Say the name of an app and it opens, or say "take a screenshot" or "next track".
-              Start with "Hey Rustle" and you do not need to touch the keyboard at all. You
-              write the phrases yourself.</span>
-      </div>
-      <div>
-        <b>Dictionary</b>
-        <span>For the names it keeps getting wrong. Spell each one the way you want it written,
-              and Rustle shows the engine your spelling before it listens.</span>
-      </div>
-      <div>
-        <b>Snippets</b>
-        <span>Say a short phrase and get a long one: an address, a link, the paragraph you find
-              yourself typing every week.</span>
-      </div>
-      <div>
-        <b>What you said</b>
-        <span>Everything you have said, searchable, with how much you wrote. Delete any line you
-              would rather not keep.</span>
-      </div>
-      <div>
-        <b>Tools</b>
-        <span>From version 1.0.5: more than forty small tools in one app, so you do not need a separate download for each: notes, a
-              planner with reminders, timers, clipboard history, screenshots, a screen recorder, PDF
-              pages, smaller videos and pictures, an autoclicker, and sending files to
-              your phone. Most of them can be opened by voice.</span>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Nothing leaves your computer</h2>
-    <div class="claim">
-      <p><strong>There is no Rustle server, and no account.</strong></p>
-      <p>
-        Speech recognition runs on your own machine. Your voice is never uploaded, and neither
-        are your words.
+<section class="tools" id="tools">
+  <div class="w">
+    <div class="top">
+      <h2>More than forty tools in the same app</h2>
+      <p class="lede">
+        New in version 1.0.5, so you don't need a separate download for each. Most of them open
+        when you ask for them out loud.
       </p>
     </div>
-    <p>
-      Rustle turns speech into text with <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a>,
-      an open-source engine that runs locally. The engine comes with Rustle, so dictation works
-      with no internet connection.
-    </p>
-    <p>
-      Everything Rustle keeps, and where it keeps it, is listed on the
-      <a href="privacy.html">privacy page</a>. It takes a couple of minutes to read.
-    </p>
-  </section>
+    <div class="doors">
+        <button type="button" class="door hi" style="--i:0;--a:88.0%;--b:72.5%" aria-label="Notes" aria-pressed="false" data-says="Write it or say it. Stick one on the screen to keep it in sight.">
+          <img src="pictures/tool-notes.webp" width="1250" height="1040" alt=""><s class="up"></s><s class="lo"></s><em>Notes</em></button>
+        <button type="button" class="door hi" style="--i:1;--a:72.5%;--b:57.0%" aria-label="Planner" aria-pressed="false" data-says="Things to do, with reminders. Write them the way you would say them.">
+          <img src="pictures/tool-planner.webp" width="1250" height="1040" alt=""><s class="up"></s><s class="lo"></s><em>Planner</em></button>
+        <button type="button" class="door hi open" style="--i:2;--a:57.0%;--b:41.5%" aria-label="Recording to text" aria-pressed="true" data-says="Drop in a voice note, a video or a call and get it in writing.">
+          <img src="pictures/tool-recordings.webp" width="1250" height="1040" alt=""><s class="up"></s><s class="lo"></s><em>Recording to text</em></button>
+        <button type="button" class="door lw" style="--i:3;--a:41.5%;--b:26.0%" aria-label="PDF pages" aria-pressed="false" data-says="Join PDFs, and move, turn or take out pages.">
+          <img src="pictures/tool-pdf.webp" width="1250" height="1040" alt=""><s class="up"></s><s class="lo"></s><em>PDF pages</em></button>
+        <button type="button" class="door lw" style="--i:4;--a:26.0%;--b:10.5%" aria-label="Phone and computer" aria-pressed="false" data-says="Send files and photos either way over your wifi.">
+          <img src="pictures/tool-phone.webp" width="1250" height="1040" alt=""><s class="up"></s><s class="lo"></s><em>Phone and computer</em></button>
+    </div>
+    <div class="cap">
+      <div aria-live="polite">
+        <h3 class="name">Recording to text</h3>
+        <p class="fine text">Drop in a voice note, a video or a call and get it in writing.</p>
+      </div>
+      <p class="fine">
+        Also inside: timers, clipboard history, screenshots, a screen recorder, smaller videos and
+        pictures, zip files, a colour picker, a world clock and an autoclicker.
+      </p>
+    </div>
+  </div>
+</section>
 
-  <section id="get">
-    <h2>Getting it</h2>
-    <p>
-      Rustle is <a href="https://apps.microsoft.com/detail/9N03MH842P4Q">free on the Microsoft Store</a>.
-    </p>
+<section class="priv" id="private">
+  <div class="w g">
+    <h2>Nothing you say leaves your computer</h2>
+    <div class="x">
+      <p class="lede">
+        There is no Rustle server and no account. Your voice is turned into text on your own
+        machine by <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a>, an open-source
+        engine that comes with Rustle, so dictation works with the internet off.
+      </p>
+      <p><a href="privacy.html">Read exactly what is kept, and where</a></p>
+    </div>
+  </div>
+</section>
 
-    <h3>What happens on first run</h3>
-    <p>
-      Rustle looks at your computer and offers the best setup it can run. The listening engine is
-      already inside the app, so it can hear you straight away. On a computer with an NVIDIA
-      graphics card, it offers a faster engine and a more accurate model to download first, and
-      says how big the download is. You can start with what is there instead. Then a short
-      introduction shows you which keys to hold.
-    </p>
+<section class="two">
+  <div class="w g">
+    <h2>It learns how you talk</h2>
+    <div class="list">
+      <h3>The names it gets wrong</h3>
+      <p>Spell each one the way you want it written, and Rustle knows your spelling before it listens.</p>
+      <h3>Phrases of your own</h3>
+      <p>Say a short one and get a long one: an address, a link, the paragraph you type every week.
+         Or have it open what you ask for.</p>
+      <h3>Hands off the keyboard</h3>
+      <p>Start with "Hey Rustle" and there is nothing to hold.</p>
+      <h3>Everything you said</h3>
+      <p>Kept on your computer and easy to search. Delete any line you would rather not keep.</p>
+      <h3>Nowhere to type?</h3>
+      <p>Your words wait on the clipboard instead.</p>
+    </div>
+  </div>
+</section>
 
-    <h3>What it needs</h3>
-    <ul>
-      <li>Windows 10 (version 1809) or Windows 11, 64-bit.</li>
-      <li>A microphone.</li>
-      <li>About 1 GB of disk space. The faster setup for a graphics card adds about 2.5 GB, and
-          Rustle Pro's writing model about 2.5 GB more. Both are optional.</li>
-    </ul>
-  </section>
+<section class="plans" id="get">
+  <div class="w">
+    <h2>Free, or $29 once</h2>
+    <div class="pair">
+      <div class="plan f">
+        <p class="cost">Free</p>
+        <ul>
+          <li>Dictation in English, in any program</li>
+          <li>Voice commands, and phrases of your own</li>
+          <li>More than forty small tools</li>
+          <li>No time limit, and no account</li>
+        </ul>
+        <p><a class="btn press" href="https://apps.microsoft.com/detail/9N03MH842P4Q">Get it from the Microsoft Store</a></p>
+      </div>
+      <div class="plan p">
+        <p class="cost">$29<small>once, for every computer you own</small></p>
+        <ul>
+          <li>Turns rambling into clean sentences</li>
+          <li>99 languages, following your keyboard</li>
+          <li>Fixes, shortens, translates or replies to text you select</li>
+          <li>Writes a summary of a recording</li>
+        </ul>
+        <p><a class="btn press" href="pro.html">See Rustle Pro</a></p>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <section>
+<section class="two">
+  <div class="w g">
     <h2>Questions</h2>
+    <div>
+        <details>
+          <summary>Does it work offline?</summary>
+          <p>
+          Yes. Dictation and commands work with no internet connection. Rustle only goes online if you
+          choose to download something extra, such as the faster engine for a graphics card or the
+          helper that makes videos smaller.
+          </p>
+        </details>
+        <details>
+          <summary>Is it really free?</summary>
+          <p>
+          Yes. The free version does not expire and does not need an account.
+          <a href="pro.html">Rustle Pro</a> is a separate one-off purchase that tidies up what you
+          said, helps you write, and works in other languages.
+          </p>
+        </details>
+        <details>
+          <summary>How accurate is it?</summary>
+          <p>
+          Good enough to write with, and it improves when you teach it the names it keeps getting wrong.
+          Like all speech recognition it still makes mistakes, so check anything important before you
+          send it.
+          </p>
+        </details>
+        <details>
+          <summary>Can I stop it listening?</summary>
+          <p>
+          Yes. It records while you hold the keys and stops when you let go. Out of the box it also
+          listens for its own name, which keeps the microphone open. That sound is not saved and never
+          leaves your computer, and you can switch it off in Settings, under Speaking, with
+          Answer to "Hey Rustle". The <a href="privacy.html">privacy policy</a>
+          explains exactly what happens to it.
+          </p>
+        </details>
+        <details>
+          <summary>What happens the first time I open it?</summary>
+          <p>
+          Rustle looks at your computer and offers the best setup it can run. The listening engine is
+          already inside the app, so it can hear you straight away. On a computer with an NVIDIA
+          graphics card, it offers a faster engine and a more accurate model to download first, and
+          says how big the download is. You can start with what is there instead. Then a short
+          introduction shows you which keys to hold.
+          </p>
+        </details>
+        <details>
+          <summary>What does my computer need?</summary>
+          <p>
+          Windows 10 (version 1809) or Windows 11, 64-bit, a microphone, and about 1 GB of disk space.
+          The faster setup for a graphics card adds about 2.5 GB, and Rustle Pro's writing model about
+          2.5 GB more. Both are optional.
+          </p>
+        </details>
+    </div>
+  </div>
+</section>
+</main>
 
-    <h3>Does it work offline?</h3>
-    <p>
-      Yes. Dictation and commands work with no internet connection. Rustle only goes online if you
-      choose to download something extra, such as the faster engine for a graphics card or the
-      helper that makes videos smaller.
-    </p>
+<footer class="foot">
+  <img class="big" src="mark.svg" width="568" height="536" alt="" loading="lazy">
+  <div class="w">
+    <div class="t">
+      <h2>Give your hands a rest</h2>
+      <p><a class="btn press" href="https://apps.microsoft.com/detail/9N03MH842P4Q">Get it from the Microsoft Store</a></p>
+      <nav aria-label="All pages">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="pro.html">Rustle Pro</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refunds</a>
+        <a href="cookies.html">Cookies</a>
+      </nav>
+      <p class="fine">
+        Rustle Pro is sold through Paddle.com, the merchant of record.
+        <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>
+      </p>
+      <p class="fine">
+        Speech is turned into text by <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a>,
+        running on your own computer.
+      </p>
+      <p class="fine">&copy; 2026 Malix</p>
+    </div>
+  </div>
+</footer>
 
-    <h3>Is it really free?</h3>
-    <p>
-      Yes. The free version does not expire and does not need an account.
-      <a href="pro.html">Rustle Pro</a> is a separate one-off purchase that tidies up what you
-      said, helps you write, and works in other languages.
-    </p>
-
-    <h3>How accurate is it?</h3>
-    <p>
-      Good enough to write with, and it improves when you teach it. Put the names it keeps getting
-      wrong into the dictionary and it starts spelling them your way. Like all speech recognition
-      it still makes mistakes, so check anything important before you send it.
-    </p>
-
-    <h3>Can I stop it listening?</h3>
-    <p>
-      Yes. It records while you hold the keys and stops when you let go. Out of the box it also
-      listens for its own name, which keeps the microphone open. That sound is not saved and never
-      leaves your computer, and you can switch it off in Settings, under Speaking, with
-      Answer to "Hey Rustle". The <a href="privacy.html">privacy policy</a>
-      explains exactly what happens to it.
-    </p>
-  </section>
-
-  </main>
-
-  <footer>
-    <p>
-      Rustle is made and sold by Malik Alkhayat, publishing as Malix, in Jeddah, Saudi Arabia.
-      Rustle Pro is sold through Paddle.com, the merchant of record.
-      <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>
-    </p>
-    <p>
-      <a href="pro.html">Rustle Pro</a> &middot;
-      <a href="privacy.html">Privacy</a> &middot;
-      <a href="terms.html">Terms</a> &middot;
-      <a href="refund.html">Refunds</a> &middot;
-      <a href="cookies.html">Cookies</a>
-    </p>
-    <p>&copy; 2026 Malik Alkhayat</p>
-  </footer>
-
-</div>
+<script src="site.js"></script>
 </body>
 </html>

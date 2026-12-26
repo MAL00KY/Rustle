@@ -5,257 +5,215 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rustle Pro: buy it once, keep it</title>
 <meta name="description" content="Rustle Pro turns what you said into what you meant, and listens in other languages as well as English. $29 once, with no subscription, and it runs entirely on your own computer.">
+<meta name="theme-color" content="#0a110d">
+<meta property="og:title" content="Rustle Pro: buy it once, keep it">
+<meta property="og:description" content="Rustle Pro turns what you said into what you meant, and listens in other languages as well as English. $29 once, with no subscription, and it runs entirely on your own computer.">
+<meta property="og:image" content="https://mal00ky.github.io/Rustle/pictures/card.jpg">
+<meta property="og:url" content="https://mal00ky.github.io/Rustle/pro.html">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<style>
-  /* Only what this page needs beyond the shared sheet. */
-  .price-line {
-    display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
-    margin: 0 0 30px;
-  }
-  .price-line .amount {
-    font-family: "IBM Plex Mono", ui-monospace, monospace;
-    font-size: 44px; font-weight: 500; letter-spacing: -.02em; color: var(--ink);
-  }
-  .price-line .once { color: var(--quiet); font-size: 18px; }
-
-  .adds { display: grid; gap: 2px; margin: 0 0 10px; }
-  .adds article {
-    padding: 22px 0; border-bottom: 1px solid var(--line-soft);
-  }
-  .adds article:first-child { border-top: 1px solid var(--line); }
-  .adds h3 { margin: 0 0 8px; font-size: 20px; }
-  .adds p { margin: 0; color: var(--quiet); }
-  .adds p em { color: var(--ink); font-style: normal; }
-
-  .warn-quote {
-    background: var(--raise); border: 1px solid var(--line);
-    border-left: 2px solid var(--clay);
-    border-radius: 0 7px 7px 0;
-    padding: 24px 26px; margin: 0 0 22px;
-  }
-  .warn-quote p:last-child { margin-bottom: 0; }
-  .warn-quote strong { color: var(--clay); }
-
-  td.yes { color: var(--leaf); font-weight: 600; white-space: nowrap; }
-  td.nope { color: var(--quiet); white-space: nowrap; }
-</style>
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to the content</a>
 
-<div class="wrap">
+<header class="nav w">
+  <a class="me" href="index.html">
+    <!-- drawn by tools\make-icons.py: the same mark as the app -->
+    <img src="logo.svg" width="34" height="34" alt="">Rustle</a>
+  <nav aria-label="Rustle">
+    <a class="wide" href="index.html#tools">Tools</a>
+    <a class="wide" href="privacy.html">Privacy</a>
+    <a href="pro.html" aria-current="page">Rustle Pro</a>
+  </nav>
+</header>
 
-  <header class="mast">
-    <img src="logo.svg" width="34" height="34" alt="">
-    <b>Rustle</b>
-    <nav aria-label="Rustle" style="margin-left:auto; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px 18px;">
-      <a href="index.html" style="margin-left:0">Home</a>
-      <a href="privacy.html" style="margin-left:0">Privacy</a>
-      <a href="terms.html" style="margin-left:0">Terms</a>
-      <a href="refund.html" style="margin-left:0">Refunds</a>
-    </nav>
-  </header>
-
-  <main id="main" tabindex="-1">
-
-  <div class="hero">
-    <p class="eyebrow">Rustle Pro</p>
-    <h1>Buy it once, keep it.</h1>
-    <p class="lede">
-      The free version types what you say in English. Pro <em>writes for you</em>: ramble, stop,
-      start again, and a clean sentence comes out. It listens in other languages too. There is
-      no subscription and no account, and all of it still runs on your own computer.
-    </p>
-
-    <div class="price-line">
-      <span class="amount">$29</span>
-      <span class="once">once, and yours to keep on every computer you own</span>
-    </div>
-
-    <div class="get">
-      <button type="button" class="btn buy-pro">Buy Rustle Pro</button>
-      <a class="btn plain" href="index.html">Try the free one first</a>
-    </div>
-    <p class="fine">
-      Windows 10 and 11. Fourteen-day <a href="refund.html">refund</a>, no questions asked.
-    </p>
-    <p class="fine">
+<main id="main" tabindex="-1">
+<section class="hero pro">
+  <div class="w g">
+    <div class="t">
+      <h1>Buy it once, keep it</h1>
+      <p class="lede">
+        The free version types what you say in English. Pro writes what you meant: ramble, stop,
+        start again, and a clean sentence comes out. It listens in other languages too, and all of
+        it runs on your own computer.
+      </p>
+      <p class="cost">$29<small>once, for every computer you own</small></p>
+      <p class="row">
+        <button type="button" class="btn press buy-pro">Buy Rustle Pro</button>
+        <a class="btn plain press" href="index.html">Try the free one first</a>
+      </p>
+      <p class="fine">No subscription. Fourteen-day <a href="refund.html">refund</a>, no questions asked. Windows 10 and 11.</p>
+      <p class="fine small">
       Checkout is run by Paddle.com, the reseller and merchant of record for Rustle Pro. Pressing
       Buy loads Paddle's checkout on this page; nothing from Paddle loads before that
       (<a href="cookies.html">cookies</a>). By buying, you agree to the <a href="terms.html">Terms</a>
       and <a href="https://www.paddle.com/legal/buyer-terms">Paddle's Buyer Terms</a>.
-    </p>
-    <noscript><p class="fine">The checkout needs JavaScript. Without it, email
+      </p>
+      <noscript><p class="fine">The checkout needs JavaScript. Without it, email
       <a href="mailto:malix.kayat@gmail.com?subject=Buying%20Rustle%20Pro">malix.kayat@gmail.com</a>
       to buy.</p></noscript>
+    </div>
+    <!-- Written by the real writing model on 26 December 2026. Do not touch it up. -->
+    <div class="turn">
+      <div class="r"><b>What you said</b><p>um so can you send me the, the poster by Tuesday, no, Wednesday, so I can, uh, have a look before it goes to print</p></div>
+      <div class="c"><b>What Pro writes</b><p>So can you send me the poster by Wednesday so I can have a look before it goes to print.</p></div>
+    </div>
   </div>
+</section>
 
-  <!-- ===================================================================
-       WHAT PRO ADDS
-
-       This is the only place the feature list lives. Change these three
-       articles and the rest of the page follows: the comparison table below
-       reads from the same names, so keep them in step.
-       =================================================================== -->
-  <section>
+<section class="adds">
+  <div class="w">
     <h2>What Pro adds</h2>
-
-    <div class="adds">
-
-      <article>
+    <!-- The one place the feature list lives. The table below uses the same names. -->
+    <div class="l">
+      <div>
         <h3>It writes it properly</h3>
-        <p>
-          Ramble, stop, start again, say "um", and you still get clean prose. A small language model on your own machine turns what you said into what you meant, and none of it is sent anywhere.
-        </p>
-      </article>
-
-      <article>
-        <h3>Per-app voices</h3>
-        <p>
-          Full sentences and proper punctuation in your email, something shorter and more relaxed in a chat window, and no automatic capitals in a code editor. You set the voice once for each program.
-        </p>
-      </article>
-
-      <article>
+        <p>Ramble, stop, start again, say "um", and you still get clean prose. A small language model on your own machine turns what you said into what you meant, and none of it is sent anywhere.</p>
+      </div>
+      <div>
         <h3>In your language too</h3>
-        <p>
-          The free version hears English. Pro listens in the other languages the speech engine was trained on, 99 in all, and follows your keyboard, so when you switch to Arabic with Win+Space, Rustle listens in Arabic. Rambling Arabic comes out as clean Arabic. How well it hears a language depends on the language: it is at its best in the widely spoken ones. If it does not hear yours well enough, the fourteen-day refund covers it.
-        </p>
-      </article>
-
-      <article>
+        <p>The free version hears English. Pro listens in the other languages the speech engine was trained on, 99 in all, and follows your keyboard, so when you switch to Arabic with Win+Space, Rustle listens in Arabic. Rambling Arabic comes out as clean Arabic. How well it hears a language depends on the language: it is at its best in the widely spoken ones. If it does not hear yours well enough, the fourteen-day refund covers it.</p>
+      </div>
+      <div>
+        <h3>Per-app voices</h3>
+        <p>Full sentences and proper punctuation in your email, something shorter and more relaxed in a chat window, and no automatic capitals in a code editor. You set the voice once for each program.</p>
+      </div>
+      <div>
         <h3>Help with writing</h3>
-        <p>
-          From version 1.0.5: select text in any program, and Rustle can fix it, shorten it, translate it or draft a reply. You see the result before anything is replaced.
-        </p>
-      </article>
-
-      <article>
+        <p>From version 1.0.5: select text in any program, and Rustle can fix it, shorten it, translate it or draft a reply. You see the result before anything is replaced.</p>
+      </div>
+      <div>
         <h3>A summary of a recording</h3>
-        <p>
-          From version 1.0.5: Rustle can turn a recording, video or call into text for free. Pro also writes a summary of it.
-        </p>
-      </article>
-
+        <p>From version 1.0.5: Rustle can turn a recording, video or call into text for free. Pro also writes a summary of it.</p>
+      </div>
     </div>
     <p class="fine">Pro includes everything in the free version. The writing model can make mistakes, so read what it writes before you send it.</p>
-  </section>
+  </div>
+</section>
 
-  <section>
+<section class="free-pro">
+  <div class="w">
     <h2>Free or Pro</h2>
-    <div class="scroller">
-      <table>
-        <thead>
-          <tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Voice typing anywhere in Windows</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>Voice commands to open things</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>Runs on your own computer</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>Uses your graphics chip</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>Dictionary and snippets</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>Unlimited dictionary corrections</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>Dictation in English</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>More than forty small tools (from version 1.0.5)</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-          <tr><td>Dictation in 99 languages, following your keyboard</td><td class="nope">No</td><td class="yes">Yes</td></tr>
-          <tr><td>Turns rambling into clean prose</td><td class="nope">No</td><td class="yes">Yes</td></tr>
-          <tr><td>A different writing voice per app</td><td class="nope">No</td><td class="yes">Yes</td></tr>
-          <tr><td>Fix, shorten, translate or reply to selected text (from version 1.0.5)</td><td class="nope">No</td><td class="yes">Yes</td></tr>
-          <tr><td>A summary of a recording (from version 1.0.5)</td><td class="nope">No</td><td class="yes">Yes</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p>
+    <table>
+      <thead>
+        <tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Voice typing anywhere in Windows</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Voice commands to open things</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Runs on your own computer</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Uses your graphics chip</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Dictionary and snippets</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Unlimited dictionary corrections</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Dictation in English</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>More than forty small tools (from version 1.0.5)</td><td><span class="bar"></span><span class="sr-only">Yes</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Dictation in 99 languages, following your keyboard</td><td><span class="no">No</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Turns rambling into clean prose</td><td><span class="no">No</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>A different writing voice per app</td><td><span class="no">No</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>Fix, shorten, translate or reply to selected text (from version 1.0.5)</td><td><span class="no">No</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+        <tr><td>A summary of a recording (from version 1.0.5)</td><td><span class="no">No</span></td><td><span class="bar"></span><span class="sr-only">Yes</span></td></tr>
+      </tbody>
+    </table>
+    <p class="lede">
       The free version is on the <a href="https://apps.microsoft.com/detail/9N03MH842P4Q">Microsoft Store</a>, and it is not a trial.
       It does not expire, there is no limit on how much you say, and it keeps working whether or
       not you ever buy Pro.
     </p>
-  </section>
+  </div>
+</section>
 
-
-  <section>
+<section class="two">
+  <div class="w g">
     <h2>The boring, important part</h2>
+    <div class="list">
+      <h3>What happens after you pay</h3>
+      <p>
+        You get a licence key by email: Paddle passes me your email address so the key can be sent
+        to it. If it has not arrived within a day, write to <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>. Paste the key into Rustle once and you can forget
+        about it. The key works on <strong>every computer you own</strong>, including ones you have
+        not bought yet. Nothing counts your computers, because there is no server to count them.
+      </p>
 
-    <h3>What happens after you pay</h3>
-    <p>
-      You get a licence key by email: Paddle passes me your email address so the key can be sent
-      to it. If it has not arrived within a day, write to <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>. Paste the key into Rustle once and you can forget
-      about it. The key works on <strong>every computer you own</strong>, including ones you have
-      not bought yet. Nothing counts your computers, because there is no server to count them.
-    </p>
+      <h3>If the internet is down</h3>
+      <p>
+        Rustle keeps working. The key is checked on your own computer rather than online, so Pro
+        works without an internet connection.
+      </p>
 
-    <h3>If the internet is down</h3>
-    <p>
-      Rustle keeps working. The key is checked on your own computer rather than online, so Pro
-      works without an internet connection.
-    </p>
+      <h3>Refunds</h3>
+      <p>
+        You have fourteen days. <a href="mailto:malix.kayat@gmail.com">Send an email</a> and your money comes back, with no form to fill in.
+        The <a href="refund.html">refund policy</a> has the details.
+      </p>
 
-    <h3>Refunds</h3>
-    <p>
-      You have fourteen days. <a href="mailto:malix.kayat@gmail.com">Send an email</a> and your money comes back, with no form to fill in.
-      The <a href="refund.html">refund policy</a> has the details.
-    </p>
+      <h3>Updates</h3>
+      <p>
+        Updates are included for as long as Rustle exists. You will not be asked to pay again for a
+        new version.
+      </p>
 
-    <h3>Updates</h3>
-    <p>
-      Updates are included for as long as Rustle exists. You will not be asked to pay again for a
-      new version.
-    </p>
+      <h3>Your words</h3>
+      <p>
+        Pro is exactly as private as the free version. Your speech is turned into text on your own
+        machine, and none of it leaves. The writing model is downloaded once, from the same places
+        as the speech engine, and then runs offline. The <a href="privacy.html">privacy policy</a>
+        has the details.
+      </p>
+    </div>
+  </div>
+</section>
 
-    <h3>Your words</h3>
-    <p>
-      Pro is exactly as private as the free version. Your speech is turned into text on your own
-      machine, and none of it leaves. The writing model is downloaded once, from the same places
-      as the speech engine, and then runs offline. The <a href="privacy.html">privacy policy</a>
-      has the details.
-    </p>
-  </section>
-
-  <section>
-    <div class="claim">
-      <p>Pay once, and use it on every computer you own.</p>
+<section class="last">
+  <div class="w">
+    <div class="plan p">
+      <h2>Pay once, use it on every computer you own</h2>
       <p>If it is not for you, you have fourteen days to get your money back.</p>
-    </div>
-    <div class="get">
-      <button type="button" class="btn buy-pro">Buy Rustle Pro for $29</button>
-      <a class="btn plain" href="index.html">Get the free one</a>
-    </div>
-    <p class="fine">
+      <p class="row">
+        <button type="button" class="btn press buy-pro">Buy Rustle Pro for $29</button>
+        <a class="btn plain press" href="index.html">Get the free one</a>
+      </p>
+      <p class="fine small">
       Checkout is run by Paddle.com, the reseller and merchant of record for Rustle Pro. Pressing
       Buy loads Paddle's checkout on this page; nothing from Paddle loads before that
       (<a href="cookies.html">cookies</a>). By buying, you agree to the <a href="terms.html">Terms</a>
       and <a href="https://www.paddle.com/legal/buyer-terms">Paddle's Buyer Terms</a>.
-    </p>
-    <noscript><p class="fine">The checkout needs JavaScript. Without it, email
-      <a href="mailto:malix.kayat@gmail.com?subject=Buying%20Rustle%20Pro">malix.kayat@gmail.com</a>
-      to buy.</p></noscript>
-  </section>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
 
-  </main>
+<footer class="foot">
+  <img class="big" src="mark.svg" width="568" height="536" alt="" loading="lazy">
+  <div class="w">
+    <div class="t">
+      <h2>Give your hands a rest</h2>
+      <p><a class="btn press" href="https://apps.microsoft.com/detail/9N03MH842P4Q">Get it from the Microsoft Store</a></p>
+      <nav aria-label="All pages">
+        <a href="index.html">Home</a>
+        <a href="pro.html" aria-current="page">Rustle Pro</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund.html">Refunds</a>
+        <a href="cookies.html">Cookies</a>
+      </nav>
+      <p class="fine">
+        Rustle Pro is sold through Paddle.com, the merchant of record.
+        <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>
+      </p>
+      <p class="fine">
+        Speech is turned into text by <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a>,
+        running on your own computer.
+      </p>
+      <p class="fine">&copy; 2026 Malix</p>
+    </div>
+  </div>
+</footer>
 
-  <footer>
-    <p>
-      Rustle is made and sold by Malik Alkhayat, publishing as Malix, in Jeddah, Saudi Arabia.
-      Rustle Pro is sold through Paddle.com, the merchant of record.
-      <a href="mailto:malix.kayat@gmail.com">malix.kayat@gmail.com</a>
-    </p>
-    <p>
-      <a href="index.html">The free version</a> &middot;
-      <a href="privacy.html">Privacy</a> &middot;
-      <a href="terms.html">Terms</a> &middot;
-      <a href="refund.html">Refunds</a> &middot;
-      <a href="cookies.html">Cookies</a>
-    </p>
-    <p>
-      Speech is turned into text by <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a>,
-      running on your own computer. &copy; 2026 Malik Alkhayat
-    </p>
-  </footer>
-
-</div>
-
+<script src="site.js"></script>
 <script>
   // Paddle's checkout opens on top of this page. Nothing of Paddle's is loaded
   // until somebody presses Buy: Paddle.js brings Paddle's own tracking with it
@@ -301,7 +259,10 @@
 
     function settle() {
       var buttons = document.querySelectorAll('.buy-pro');
-      for (var i = 0; i < buttons.length; i++) buttons[i].removeAttribute('aria-busy');
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].removeAttribute('aria-busy');
+        if (buttons[i].was) buttons[i].textContent = buttons[i].was;
+      }
       var go = then; then = null;
       if (!go) return;
       if (state === 'ready') go(); else byEmail();
@@ -310,7 +271,11 @@
     var buttons = document.querySelectorAll('.buy-pro');
     for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener('click', function () {
-        if (state === 'idle' || state === 'loading') this.setAttribute('aria-busy', 'true');
+        if (state === 'idle') {
+          this.setAttribute('aria-busy', 'true');
+          this.was = this.textContent;
+          this.textContent = 'Opening the checkout';
+        }
         load(open);
       });
     }
