@@ -264,9 +264,9 @@ td.no { width: 90px; color: var(--go); font-weight: 600; }
   .markbox { width: min(66%, 300px); }
   .btn { padding-inline: 27px; }
   .tools { padding-top: 76px; }
-  .doors { --h: 430px; height: calc(var(--h) + 8px); padding: 4px 20px; margin-inline: -20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .doors { --h: 430px; height: calc(var(--h) + 8px); padding: 4px 20px; margin-inline: -20px; overflow-x: auto; scrollbar-width: none; }
   .doors::-webkit-scrollbar { display: none; }
-  .door { flex: 0 0 86px; margin-left: -30px; transform: none; scroll-snap-align: center; transition: flex-basis .6s var(--out); clip-path: polygon(38px 0, 100% 0, calc(100% - 38px) 100%, 0 100%); }
+  .door { flex: 0 0 86px; margin-left: -30px; transform: none; transition: flex-basis .6s var(--out); clip-path: polygon(38px 0, 100% 0, calc(100% - 38px) 100%, 0 100%); }
   .door.open { flex-basis: min(304px, 78vw); }
   .door em { display: none; }
   .door svg { width: 216px; top: 38%; }
