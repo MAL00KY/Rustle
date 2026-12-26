@@ -1,22 +1,44 @@
 # Rustle
 
-Voice typing and voice commands for Windows. Hold two keys, say what you mean, and the words appear wherever your cursor is. Say the name of an app and it opens.
+Talk instead of typing on Windows, with more than forty small tools around it.
 
-Rustle runs on your own computer. Nothing you say is uploaded, and there is no account to make.
+Hold two keys, talk, and let go. Your words appear wherever your cursor is: an email, a chat, a document, a search box. Rustle runs on your own computer. Nothing you say is uploaded, and there is no account to make.
 
 ## Get it
 
-- **Website:** https://mal00ky.github.io/Rustle/
 - **Microsoft Store:** https://apps.microsoft.com/detail/9N03MH842P4Q
+- **Website:** https://mal00ky.github.io/Rustle/
 - **Rustle Pro:** https://mal00ky.github.io/Rustle/pro.html
 
-## What is in this repository
+Windows 10 version 1809 or newer, or Windows 11, 64-bit.
 
-This repository holds the Rustle website and the files the app downloads. The app's source code is not published here.
+## What it does
+
+**Dictation.** Works in any program that takes text, leaves out the "um" and "uh", and learns the names and words you teach it.
+
+**Things you ask for out loud.** Say "open my downloads", "take a screenshot" or "set a ten minute timer". Hold a key to ask, or start with "Hey Rustle". You can add phrases of your own.
+
+**Tools, from version 1.0.5:**
+
+- **Every day:** notes, a planner with reminders, timers, clipboard history, sums and units, world clock, password maker
+- **On the screen:** screenshots, a screen recorder, copying text out of pictures, drawing on the screen, a colour picker, a ruler
+- **Sound and words:** recordings, videos and calls turned into text, reading aloud, cutting and joining sound files, QR codes
+- **Files:** joining PDFs, smaller videos and pictures, renaming many files, zip files, finding duplicates, backing up a folder, sending files to your phone over your own wifi
+- **This PC:** an autoclicker, a volume control for each app, microphone off, putting windows back in place, keeping the computer awake
+
+## Free, and Pro
+
+Rustle is free. Dictation in English has no word limit and does not expire.
+
+Rustle Pro is an optional one-off purchase of US$29, not a subscription. It adds cleaned-up sentences, writing help, summaries of recordings, and dictation in other languages, including Arabic.
 
 ## Privacy
 
-Speech is turned into text on your own machine with [whisper.cpp](https://github.com/ggml-org/whisper.cpp). The [privacy policy](https://mal00ky.github.io/Rustle/privacy.html) sets out exactly what Rustle keeps and where.
+Speech is turned into text on your own machine with [whisper.cpp](https://github.com/ggml-org/whisper.cpp). Rustle goes online to download a speech engine, a model or the video helper when you choose one, and nothing you have said or typed is part of that. The [privacy policy](https://mal00ky.github.io/Rustle/privacy.html) sets out exactly what Rustle keeps and where.
+
+## What is in this repository
+
+The Rustle website, and some of the files the app downloads. The app's source code is not published here.
 
 ## Contact
 
