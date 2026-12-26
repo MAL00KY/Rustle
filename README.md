@@ -4,6 +4,8 @@ Talk instead of typing on Windows, with more than forty small tools around it.
 
 Hold two keys, talk, and let go. Your words appear wherever your cursor is: an email, a chat, a document, a search box. Rustle runs on your own computer. Nothing you say is uploaded, and there is no account to make.
 
+![Rustle's Home page: starred tools, three to try today, and the last things said](pictures/home.jpg)
+
 ## Get it
 
 - **Microsoft Store:** https://apps.microsoft.com/detail/9N03MH842P4Q
@@ -25,6 +27,10 @@ Windows 10 version 1809 or newer, or Windows 11, 64-bit.
 - **Sound and words:** recordings, videos and calls turned into text, reading aloud, cutting and joining sound files, QR codes
 - **Files:** joining PDFs, smaller videos and pictures, renaming many files, zip files, finding duplicates, backing up a folder, sending files to your phone over your own wifi
 - **This PC:** an autoclicker, a volume control for each app, microphone off, putting windows back in place, keeping the computer awake
+
+| | |
+| --- | --- |
+| ![Talk, and it types](pictures/talk-it-types.jpg) | ![More than forty tools in one app](pictures/tools.jpg) |
 
 ## Free, and Pro
 
