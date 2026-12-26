@@ -24,7 +24,6 @@
   var doors = document.querySelector('.doors');
   if (doors) {
     var all = [].slice.call(doors.querySelectorAll('.door'));
-    var name = document.querySelector('.cap .name'), text = document.querySelector('.cap .text');
     var middle = function (i, how) {
       if (doors.scrollWidth <= doors.clientWidth + 4) return;
       // where it will stand once its neighbour has shut (sizes from style.css), not where it stands now
@@ -34,8 +33,6 @@
     var open = function (i) {
       if (all[i].classList.contains('open')) return;
       all.forEach(function (d, k) { d.classList.toggle('open', k === i); d.setAttribute('aria-pressed', k === i); });
-      name.textContent = all[i].getAttribute('aria-label');
-      text.textContent = all[i].getAttribute('data-says');
       middle(i, calm ? 'auto' : 'smooth');
     };
     all.forEach(function (d, i) {

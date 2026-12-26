@@ -24,7 +24,7 @@ Windows 10 version 1809 or newer, or Windows 11, 64-bit.
 
 **Tools, from version 1.0.5:**
 
-- **Every day:** notes, a planner with reminders, timers, clipboard history, sums and units, world clock, password maker
+- **Every day:** notes, a planner with reminders, timers, clipboard history, a calculator that converts units, world clock, password maker
 - **On the screen:** screenshots, a screen recorder, copying text out of pictures, drawing on the screen, a colour picker, a ruler
 - **Sound and words:** recordings, videos and calls turned into text, reading aloud, cutting and joining sound files, QR codes
 - **Files:** joining PDFs, smaller videos and pictures, renaming many files, zip files, finding duplicates, backing up a folder, sending files to your phone over your own wifi

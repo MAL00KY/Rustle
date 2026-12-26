@@ -114,12 +114,19 @@ main:focus { outline: none; }
 .door {
   position: relative; overflow: hidden; flex: 1 1 0; height: var(--h); margin-left: calc(var(--l) * -1 + 14px);
   clip-path: polygon(var(--l) 0, 100% 0, calc(100% - var(--l)) 100%, 0 100%);
-  text-align: left; background: #0c1210; -webkit-tap-highlight-color: transparent;
+  text-align: left; -webkit-tap-highlight-color: transparent;
   transform: translateY(calc((2 - var(--i)) * 13px)); transition: flex-grow .7s var(--out);
 }
 .door:first-child { margin-left: 0; }
 .door.open { flex-grow: 3.8; }
-.door img { position: absolute; left: calc(var(--l) * .88); top: 0; height: 94%; width: auto; max-width: none; }
+/* what each one does, drawn: --m the thing itself, --d and --h on it, --t behind it with --n on it, --g what moves */
+.door svg { position: absolute; left: 51%; top: 40.5%; width: min(490px, 40vw); height: auto; transform: translate(-50%, -50%); }
+/* what is open, by name; a little left of the middle, because the bar leans */
+.door b { position: absolute; left: calc(50% - var(--l) * .33); bottom: 34px; width: min(460px, 38vw); transform: translateX(-50%); text-align: center; font-weight: 400; font-size: 18px; line-height: 1.4; letter-spacing: -.01em; color: var(--quiet); text-wrap: balance; opacity: 0; transition: opacity .2s; }
+.door b strong { display: block; margin-bottom: 5px; font-weight: 600; font-size: 34px; line-height: 1.1; letter-spacing: -.04em; color: var(--ink); }
+.door.open b { opacity: 1; transition: opacity .4s .25s; }
+.door, .does { --m: #e9f8e1; --d: #12291c; --h: #a5d6b2; --t: #3f7a56; --n: #f1fbe9; --g: #74c98d; }
+.door { background: radial-gradient(60% 70% at 50% 50%, #17291e, #0c1210); }
 .door::before { content: ""; position: absolute; inset: 0; z-index: 1; background: var(--raise); transition: opacity .5s var(--out); }
 .door.open::before { opacity: 0; }
 /* the two halves of a shut bar; --a and --b make the cut one line across all five */
@@ -128,14 +135,14 @@ main:focus { outline: none; }
 .door .lo { clip-path: polygon(0 calc(var(--a) + 14px), 100% calc(var(--b) + 14px), 100% 100%, 0 100%); background: var(--below); }
 .door.open .up { transform: translateY(-101%); }
 .door.open .lo { transform: translateY(101%); }
-.door em { position: absolute; z-index: 2; width: 84px; font-style: normal; font-weight: 600; font-size: 17px; line-height: 1.15; letter-spacing: -.02em; transition: opacity .25s; }
+.door em { position: absolute; z-index: 2; width: 84px; font-style: normal; font-weight: 600; font-size: 16px; line-height: 1.15; letter-spacing: -.02em; transition: opacity .25s; }
 .door.hi em { top: 26px; left: calc(var(--l) + 6px); color: #0c2316; }
 .door.lw em { bottom: 24px; left: 17px; width: 78px; font-size: 16px; color: #f1fbe9; text-shadow: 0 0 10px rgba(12, 35, 22, .5); }
 .door.open em { opacity: 0; }
 .door:focus-visible { outline: none; }
 .door:focus-visible em { text-decoration: underline; text-decoration-thickness: 2px; }
-.cap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 10px 64px; margin-top: 22px; }
-.cap h3 { margin-bottom: 4px; }
+.cap { margin-top: 22px; }
+.cap .fine { max-width: 62em; }
 
 /* ----------------------------------------------------------- private: the still one */
 .priv { position: relative; margin-top: -5vw; padding: calc(5vw + 110px) 0 90px; background: var(--ground); clip-path: polygon(0 5vw, 100% 0, 100% 100%, 0 100%); }
@@ -250,7 +257,7 @@ td.no { width: 90px; color: var(--go); font-weight: 600; }
   .w { width: calc(100% - 40px); }
   .nav { padding: 12px 0; }
   .nav .wide { display: none; }
-  .hero .g, .pro .g, .tools .top, .cap, .priv .g, .two .g, .doc { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .hero .g, .pro .g, .tools .top, .priv .g, .two .g, .doc { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero .g { padding: 96px 0 64px; }
   .hero .t { gap: 22px; }
   .hero:not(.pro) .g { gap: 12px; }
@@ -262,7 +269,9 @@ td.no { width: 90px; color: var(--go); font-weight: 600; }
   .door { flex: 0 0 86px; margin-left: -30px; transform: none; scroll-snap-align: center; transition: flex-basis .6s var(--out); clip-path: polygon(38px 0, 100% 0, calc(100% - 38px) 100%, 0 100%); }
   .door.open { flex-basis: min(304px, 78vw); }
   .door em { display: none; }
-  .door img { left: 26px; height: 90%; }
+  .door svg { width: 216px; top: 38%; }
+  .door b { left: 48%; bottom: 40px; width: 212px; font-size: 16px; }
+  .door b strong { font-size: 25px; }
   .priv { padding-bottom: 60px; }
   .two { padding: 56px 0 70px; }
   .two .g > h2, .doc-head { position: static; }
