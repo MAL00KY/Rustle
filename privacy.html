@@ -261,6 +261,25 @@
     used, Rustle checks it is exactly the file its publisher released, and refuses it if not.
   </p>
 
+  <h3>Videos you download</h3>
+  <p>
+    From version 1.0.6 there is a tool that saves a video, or only its sound, from a link you give it.
+    It uses a free helper, yt-dlp, which you download first, the same way as the parts above. Then your
+    own computer goes to that site for the video and its small picture, much as your browser would, and
+    the site can see your IP address and what was asked for. Nothing about it is sent to me.
+  </p>
+  <ul>
+    <li>Once a day, when it is used, the helper asks GitHub whether there is a newer one of itself, and fetches it.</li>
+    <li>If you follow a channel, Rustle looks at it as often as you choose, while Rustle is open.</li>
+    <li>If you switch on &ldquo;Cut out the sponsors&rdquo;, the helper asks sponsor.ajay.app where they are,
+    with a short code made from the video&rsquo;s own.</li>
+    <li>If you choose your browser under &ldquo;Sign in with&rdquo;, the helper reads the sign-ins saved in that
+    browser to open the video as you. It is off unless you choose it, and Rustle does not keep them.</li>
+    <li>If you say &ldquo;download this video&rdquo;, Rustle reads the address at the top of the browser in
+    front of you, at that moment only.</li>
+    <li>Your list of downloads stays on your computer, with the rest of what Rustle keeps.</li>
+  </ul>
+
   <h3>Checking for a newer version</h3>
   <p>
     A copy of Rustle downloaded from GitHub rather than the Store asks GitHub once a day whether a

@@ -38,7 +38,7 @@ Rustle Pro is an optional one-off purchase of US$29, not a subscription. It adds
 
 ## Privacy
 
-Speech is turned into text on your own machine with [whisper.cpp](https://github.com/ggml-org/whisper.cpp). Rustle goes online to download a speech engine, a model or the video helper when you choose one, and nothing you have said or typed is part of that. The [privacy policy](https://mal00ky.github.io/Rustle/privacy.html) sets out exactly what Rustle keeps and where.
+Speech is turned into text on your own machine with [whisper.cpp](https://github.com/ggml-org/whisper.cpp). Rustle goes online to download a speech engine, a model or a helper when you choose one, or to fetch a video you ask for, and nothing you have said or typed is part of that. The [privacy policy](https://mal00ky.github.io/Rustle/privacy.html) sets out exactly what Rustle keeps and where.
 
 ## What is in this repository
 
