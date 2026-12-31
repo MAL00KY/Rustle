@@ -27,14 +27,14 @@ Windows 10 version 1809 or newer, or Windows 11, 64-bit.
 - **Every day:** notes, a planner with reminders, timers, clipboard history, a calculator that converts units, world clock, password maker
 - **On the screen:** screenshots, a screen recorder, copying text out of pictures, drawing on the screen, a colour picker, a ruler
 - **Sound and words:** recordings, videos and calls turned into text, reading aloud, cutting and joining sound files, QR codes
-- **Files:** joining PDFs, smaller videos and pictures, renaming many files, zip files, finding duplicates, backing up a folder, sending files to your phone over your own wifi
-- **This PC:** an autoclicker, a volume control for each app, microphone off, putting windows back in place, keeping the computer awake
+- **Files:** joining PDFs, smaller videos and pictures, renaming many files, zip files, finding duplicates, backing up a folder, sending files to your phone over your own wifi, smoother videos, finding what fills the disk
+- **This PC:** screen brightness, an autoclicker, a volume control for each app, microphone off, putting windows back in place, keeping the computer awake
 
 ## Free, and Pro
 
 Rustle is free. Dictation in English has no word limit and does not expire.
 
-Rustle Pro is an optional one-off purchase of US$29, not a subscription. It adds cleaned-up sentences, writing help, summaries of recordings, and dictation in other languages, including Arabic.
+Rustle Pro is an optional one-off purchase of US$29, not a subscription. It adds cleaned-up sentences, writing help, summaries of recordings, and dictation in other languages, including Arabic. From version 1.0.7 you can try it free for 7 days, with no card and no account.
 
 ## Privacy
 
